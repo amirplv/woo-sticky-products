@@ -3,6 +3,8 @@
  * Plugin Name: Woo Sticky Products Pro
  * Description: پین کردن محصولات ووکامرس با تاریخ‌بندی، اولویت نمایش و غیرفعال‌سازی خودکار پس از انقضا
  * Version: 1.2.0
+ * Author: plv
+ * Author URI: https://aryanplv.ir
  */
 
 if (!defined('ABSPATH')) exit;
